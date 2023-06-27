@@ -15,8 +15,8 @@ Members
 **Setup and Installation**
 1. Get started by downloading the jar file found in and make sure you have Java 8 installed on your computer.
 2. To run the application go to the directory that contains the jar file and enter the command ```java -jar ics427.jar login```.
-   -If this is your first time using the app, you need to create a login, to do this use the -c flag like this ```java -jar ics427.jar login -c```.
-   -This will prompt you to enter a username and password.
+   - If this is your first time using the app, you need to create a login, to do this use the -c flag like this ```java -jar ics427.jar login -c```.
+   - This will prompt you to enter a username and password.
 3. Once you do this you can then login, using the login command, and access your credentials.
 4. Follow the prompts that are printed in the console to interact with the application.
 
@@ -30,16 +30,16 @@ There is also the -u flag for the login command that lets you enter your usernam
 
 **Features**
 1. Create a new login
-   -Creates a new login with a provided name, username, and (optional) password.
-   -If no password is provided a password will be generated for you.
+   - Creates a new login with a provided name, username, and (optional) password.
+   - If no password is provided a password will be generated for you.
 2. Retrieve login
-   -Retrieves a login username and password for the user.
+   - Retrieves a login username and password for the user.
 3. Edit login
-   -Modify one or more parts of an existing login for the user.
+   - Modify one or more parts of an existing login for the user.
 4. Delete login
-   -Deletes on of the logins associated with the user.
+   - Deletes on of the logins associated with the user.
 5. Delete account
-   -Deletes the account and all logins associated with that user. Password is required before deleting the account.
+   - Deletes the account and all logins associated with that user. Password is required before deleting the account.
 
 ### Disclaimer
 This is a project for school purposes. It should be secure and function as intended, but there is always the chance of bugs or errors. Although we have done our best to protect your passwords, your data is ultimately your responsibility. Please use precaution and safe practices while using Cipher Guardian.
